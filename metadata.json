@@ -1,0 +1,8 @@
+
+{
+  "name": "GemstoneID - Değerli Taş Tanımlayıcı",
+  "description": "Yüklediğiniz fotoğraflar aracılığıyla değerli taşları anında tanıyan, teknik ve metafiziksel özelliklerini sunan akıllı bir asistan.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
